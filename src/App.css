@@ -1,0 +1,20 @@
+/* Smooth scrolling for anchor links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom focus styles */
+*:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+/* Custom button focus styles */
+button:focus {
+  outline: none;
+}
+
+/* Custom link focus styles */
+a:focus {
+  outline: none;
+}
