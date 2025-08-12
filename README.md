@@ -1,177 +1,174 @@
-# TechMintLab Website Clone
+# TechMintLab - Technology Solutions Website
 
-A modern, responsive website clone of TechMintLab built with React.js and Tailwind CSS. This project demonstrates proficiency in frontend development, component architecture, and responsive design.
+A modern, responsive website for TechMintLab showcasing technology solutions and services. Built with React, Vite, and Tailwind CSS.
 
 ## 🚀 Features
 
-- **Responsive Design**: Fully responsive layout that works on desktop, tablet, and mobile devices
-- **Modern UI/UX**: Clean, professional design with smooth animations and transitions
-- **Component-Based Architecture**: Modular React components for maintainable code
-- **Navigation**: Smooth navigation between Home and Portfolio pages using React Router
-- **Interactive Elements**: Hover effects, form interactions, and dynamic content
-- **Accessibility**: Proper semantic HTML and keyboard navigation support
-
-## 📋 Pages
-
-### Home Page
-
-- Hero section with call-to-action buttons
-- Services showcase with 6 different service categories
-- About section with company information and statistics
-- Contact form with company details
-- Responsive navigation and footer
-
-### Portfolio Page
-
-- Project showcase with filtering capabilities
-- Interactive project cards with hover effects
-- Technology stack tags for each project
-- Statistics section highlighting company achievements
-- Call-to-action section for new projects
+- **Responsive Design**: Optimized for all devices (mobile, tablet, desktop)
+- **Modern UI/UX**: Clean and professional design with smooth animations
+- **Interactive Hero Section**: Auto-advancing carousel with multiple service highlights
+- **Portfolio Showcase**: Swiper carousel with hover effects and project details
+- **Mobile-First Approach**: Touch-friendly navigation and interactions
+- **Performance Optimized**: Fast loading with Vite build system
 
 ## 🛠️ Tech Stack
 
-- **React.js**: Frontend framework with functional components
-- **Vite**: Fast build tool and development server
-- **Tailwind CSS**: Utility-first CSS framework for styling
-- **React Router**: Client-side routing for navigation
-- **Responsive Design**: Mobile-first approach with breakpoints
+- **Frontend**: React 19
+- **Build Tool**: Vite
+- **Styling**: Tailwind CSS
+- **Routing**: React Router DOM
+- **Icons**: React Icons
+- **Carousel**: Swiper.js
+- **Deployment**: Vercel
 
-## 📦 Installation
+## 📱 Responsive Breakpoints
+
+- **Mobile**: 320px - 639px
+- **Tablet**: 640px - 1023px
+- **Desktop**: 1024px+
+
+## 🎨 Components
+
+### Hero Section
+- Auto-advancing carousel (5-second intervals)
+- Multiple service highlights
+- Call-to-action buttons
+- Phone number integration
+- Responsive typography
+
+### Portfolio Section
+- Swiper carousel with navigation
+- Hover overlay cards with project details
+- Responsive image heights
+- Smooth transitions
+
+### Header Navigation
+- Mobile hamburger menu
+- Desktop navigation
+- Active route highlighting
+- Contact button
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js (v18 or higher)
+- npm or yarn
+
+### Installation
 
 1. **Clone the repository**
-
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/yourusername/techmint-clone.git
    cd techmint-clone
    ```
 
 2. **Install dependencies**
-
    ```bash
    npm install
    ```
 
-3. **Start the development server**
-
+3. **Start development server**
    ```bash
    npm run dev
    ```
 
 4. **Open your browser**
-   Navigate to `http://localhost:5173` to view the application
+   Navigate to `http://localhost:5173`
 
-## 🏗️ Project Structure
+### Build for Production
 
-```
-src/
-├── components/
-│   ├── Header.jsx          # Navigation header component
-│   └── Footer.jsx          # Footer component
-├── pages/
-│   ├── Home.jsx            # Home page component
-│   └── Portfolio.jsx       # Portfolio page component
-├── App.jsx                 # Main app component with routing
-├── main.jsx               # Application entry point
-├── index.css              # Global styles and Tailwind imports
-└── App.css                # App-specific styles
+```bash
+npm run build
 ```
 
-## 🎨 Design Features
+### Preview Production Build
 
-- **Color Scheme**: Professional blue and purple gradient theme
-- **Typography**: Inter font family for modern readability
-- **Icons**: SVG icons for crisp, scalable graphics
-- **Animations**: Smooth transitions and hover effects
-- **Layout**: CSS Grid and Flexbox for responsive layouts
+```bash
+npm run preview
+```
 
-## 📱 Responsive Breakpoints
+## 📁 Project Structure
 
-- **Mobile**: < 768px
-- **Tablet**: 768px - 1024px
-- **Desktop**: > 1024px
+```
+techmint-clone/
+├── public/
+│   ├── baner-dec-left.png
+│   ├── banner-right-image.png
+│   └── logo.png
+├── src/
+│   ├── components/
+│   │   └── Header.jsx
+│   ├── pages/
+│   │   ├── Hero.jsx
+│   │   └── Portfolio.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+├── tailwind.config.js
+└── vite.config.js
+```
 
-## 🚀 Deployment
+## 🎯 Key Features
 
-### Netlify Deployment
+### Responsive Design
+- Mobile-first approach
+- Flexible layouts
+- Touch-friendly interactions
+- Optimized typography
 
-1. Build the project: `npm run build`
-2. Deploy the `dist` folder to Netlify
-3. Configure build settings if needed
+### Performance
+- Vite for fast development
+- Optimized images
+- Minimal bundle size
+- Efficient CSS with Tailwind
+
+### Accessibility
+- Semantic HTML
+- Keyboard navigation
+- Focus management
+- Screen reader friendly
+
+## 🌐 Deployment
 
 ### Vercel Deployment
-
 1. Connect your GitHub repository to Vercel
 2. Vercel will automatically detect the Vite configuration
-3. Deploy with default settings
+3. Deploy with zero configuration
 
-## 📄 Available Scripts
+### Manual Deployment
+```bash
+npm run build
+# Upload dist/ folder to your hosting provider
+```
 
-- `npm run dev` - Start development server
-- `npm run build` - Build for production
-- `npm run preview` - Preview production build locally
-- `npm run lint` - Run ESLint for code quality
+## 📞 Contact Information
 
-## 🎯 Key Components
+- **Phone**: +91-7027944324
+- **WhatsApp**: [Contact via WhatsApp](https://wa.me/917027944324)
 
-### Header Component
+## 🤝 Contributing
 
-- Responsive navigation menu
-- Mobile hamburger menu
-- Active page highlighting
-- Smooth transitions
-
-### Footer Component
-
-- Company information
-- Social media links
-- Quick links and services
-- Copyright information
-
-### Home Page
-
-- Hero section with gradient background
-- Services grid with icons
-- About section with statistics
-- Contact form and information
-
-### Portfolio Page
-
-- Project filtering system
-- Interactive project cards
-- Technology stack display
-- Statistics and CTA sections
-
-## 🔧 Customization
-
-### Colors
-
-Modify the color scheme by updating Tailwind classes in the components. The main colors used are:
-
-- Primary: Blue (`blue-600`, `blue-700`)
-- Secondary: Purple (`purple-600`, `purple-700`)
-- Accent: Yellow (`yellow-400`, `yellow-300`)
-
-### Content
-
-Update the content by modifying the text and data in the respective component files:
-
-- `src/pages/Home.jsx` - Home page content
-- `src/pages/Portfolio.jsx` - Portfolio projects and data
-- `src/components/Header.jsx` - Navigation items
-- `src/components/Footer.jsx` - Footer content
-
-## 📞 Contact
-
-For any questions or support, please contact:
-
-- Email: info@techmintlab.com
-- Phone: +1 (555) 123-4567
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
 
 ## 📄 License
 
-This project is created for demonstration purposes as part of a technical assignment.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## �� Acknowledgments
+
+- [React](https://reactjs.org/) - Frontend framework
+- [Vite](https://vitejs.dev/) - Build tool
+- [Tailwind CSS](https://tailwindcss.com/) - CSS framework
+- [Swiper](https://swiperjs.com/) - Carousel component
+- [React Icons](https://react-icons.github.io/react-icons/) - Icon library
 
 ---
 
-**Note**: This is a clone project created for educational and demonstration purposes. All images are sourced from Unsplash and are used for placeholder purposes only.
+**TechMintLab** - Building digital presence with cutting-edge solutions.
